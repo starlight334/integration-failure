@@ -58,6 +58,12 @@ quietly fixed.
 The sealed script imported `common.py` and `simplex.py` from a sibling working directory.
 The copy in this repository adds that directory as a local path entry instead, so the
 script runs from a clean clone. That is a change of two characters and it changes no
-arithmetic: re-running the repository copy reproduces `verify/out/v62.json` byte for byte
-(sha256 `9935b317…2afb00a6`), which is the same file the sealed run produced.
+arithmetic: re-running the repository copy reproduces the same numbers, field for field.
+
+One caveat about bytes. The run output is written on Windows, so it carries CRLF line
+endings; the repository stores the same file with LF. The committed blob is therefore 82
+bytes shorter than the file the run produced, and a re-run inside a clone will make it 82
+bytes longer again. Nothing else differs. Anyone checking this should compare the parsed
+content or the field values, not the blob hash.
+
 
