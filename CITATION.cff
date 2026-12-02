@@ -1,0 +1,15 @@
+﻿cff-version: 1.2.0
+message: "If you use this code, cite the paper listed below."
+title: "Integration failure: what the single-member rates can and cannot certify"
+authors:
+  - family-names: "Liu"
+    given-names: "Xiaoan"
+    orcid: "https://orcid.org/0009-0009-2516-7476"
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+  - family-names: "Xu"
+    given-names: "Yuemin"
+    orcid: "https://orcid.org/0009-0000-3779-1772"
+    affiliation: "School of Basic Medical Sciences, Gansu Medical College, Pingliang, Gansu, China"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT

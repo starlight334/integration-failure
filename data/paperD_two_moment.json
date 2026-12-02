@@ -1,0 +1,58 @@
+{
+  "spec": "PAPER_D_BUNDLE\\paperD_two_moment_spec.json",
+  "q": 0.2,
+  "s": 0.08,
+  "K": 10,
+  "grid_n": 20001,
+  "lower_two_point": {
+    "a": 0.39999999999999997,
+    "mass_at_a": 0.5000000000000001,
+    "mass_at_0": 0.4999999999999999,
+    "pK": 5.242879999999997e-05,
+    "mean": 0.20000000000000004,
+    "second_moment": 0.08
+  },
+  "upper_two_point": {
+    "a": 0.15,
+    "mass_at_a": 0.9411764705882353,
+    "mass_at_1": 0.058823529411764705,
+    "pK": 0.0588235348390625,
+    "mean": 0.2,
+    "second_moment": 0.08
+  },
+  "grid_lp": {
+    "min": 5.2428858965206505e-05,
+    "max": 0.05882353483906002,
+    "lower_gap": 5.896520653746271e-11,
+    "upper_gap": -2.4771851236948805e-15,
+    "lower_support": [
+      [
+        0.0,
+        0.49999998437304616
+      ],
+      [
+        0.39990000000000003,
+        0.16670834375258484
+      ],
+      [
+        0.40005,
+        0.333291671874369
+      ]
+    ],
+    "upper_support": [
+      [
+        0.15,
+        0.9411764705883455
+      ],
+      [
+        1.0,
+        0.05882352941176223
+      ]
+    ]
+  },
+  "caveats": [
+    "One constructed moment pair; not a general theorem.",
+    "The grid LP is a discretized approximation, not a proof of continuous optimality.",
+    "The two-point laws are candidate extremals; exact equality with the grid LP is evidence, not proof."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "design": "K=4, r=2 active observation over order-3 marginals and the all-fail event",
+  "K": 4,
+  "r": 2,
+  "seed": 1,
+  "alpha": 1.0,
+  "base_exact_set": [
+    "(0, 1, 2)",
+    "(0, 2, 3)",
+    "(1, 2, 3)"
+  ],
+  "base_interval_set": [
+    "(0, 1, 2)",
+    "(0, 1, 3)",
+    "(0, 2, 3)",
+    "(1, 2, 3)"
+  ],
+  "base_pall_lo": 0.0,
+  "base_pall_hi": 0.07132065463857779,
+  "base_pall_width": 0.07132065463857779,
+  "observations": [
+    {
+      "kind": "triple",
+      "observation": "(0, 2, 3)",
+      "cost": 1.0,
+      "n_exact": 3,
+      "exact_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "n_interval": 3,
+      "interval_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "pall_lo": 0.0,
+      "pall_hi": 0.022559122174072167,
+      "pall_width": 0.022559122174072167,
+      "voi_width": 0.04876153246450562,
+      "candidate_shrink": 0,
+      "voi_per_cost": 0.04876153246450562,
+      "shrink_per_cost": 0.0
+    },
+    {
+      "kind": "triple",
+      "observation": "(0, 1, 2)",
+      "cost": 1.0,
+      "n_exact": 3,
+      "exact_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "n_interval": 3,
+      "interval_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "pall_lo": 0.0,
+      "pall_hi": 0.024029201791894703,
+      "pall_width": 0.024029201791894703,
+      "voi_width": 0.04729145284668308,
+      "candidate_shrink": 0,
+      "voi_per_cost": 0.04729145284668308,
+      "shrink_per_cost": 0.0
+    },
+    {
+      "kind": "all_fail",
+      "observation": "(0, 1, 2, 3)",
+      "cost": 2.0,
+      "n_exact": 3,
+      "exact_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "n_interval": 4,
+      "interval_set": [
+        "(0, 1, 2)",
+        "(0, 1, 3)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "pall_lo": 0.008609738113793303,
+      "pall_hi": 0.008609738113793303,
+      "pall_width": 0.0,
+      "voi_width": 0.07132065463857779,
+      "candidate_shrink": 0,
+      "voi_per_cost": 0.03566032731928889,
+      "shrink_per_cost": 0.0
+    },
+    {
+      "kind": "triple",
+      "observation": "(1, 2, 3)",
+      "cost": 1.0,
+      "n_exact": 3,
+      "exact_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "n_interval": 3,
+      "interval_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "pall_lo": 0.0,
+      "pall_hi": 0.06118360508933715,
+      "pall_width": 0.06118360508933715,
+      "voi_width": 0.010137049549240634,
+      "candidate_shrink": 0,
+      "voi_per_cost": 0.010137049549240634,
+      "shrink_per_cost": 0.0
+    },
+    {
+      "kind": "triple",
+      "observation": "(0, 1, 3)",
+      "cost": 1.0,
+      "n_exact": 3,
+      "exact_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "n_interval": 3,
+      "interval_set": [
+        "(0, 1, 2)",
+        "(0, 2, 3)",
+        "(1, 2, 3)"
+      ],
+      "pall_lo": 0.0,
+      "pall_hi": 0.07132065463857784,
+      "pall_width": 0.07132065463857784,
+      "voi_width": -5.551115123125783e-17,
+      "candidate_shrink": 0,
+      "voi_per_cost": -5.551115123125783e-17,
+      "shrink_per_cost": 0.0
+    }
+  ],
+  "caveats": [
+    "One random atom law; numerical illustration, not a theorem.",
+    "Costs are illustrative; changing them can change the ranking.",
+    "The all-fail observation directly identifies p_[K] but costs 2 in this illustration."
+  ]
+}

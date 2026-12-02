@@ -1,0 +1,33 @@
+{
+  "config": {
+    "seed": 20261031,
+    "n_k3": 2000,
+    "n_k4": 1000,
+    "eps": 0.01
+  },
+  "k3": {
+    "n": 2000,
+    "max_abs_diff_closed_vs_lp": 4.440892098500626e-16,
+    "median_width_r1": 0.35690059698117954,
+    "median_width_r2": 0.05759035237005318,
+    "fraction_r2_positive": 1.0
+  },
+  "k4": {
+    "n": 1000,
+    "median_width_r1": 0.3785056570008334,
+    "median_width_r2": 0.1166907916753324,
+    "median_width_r3": 0.014312139791469058,
+    "fraction_r3_positive": 1.0,
+    "max_width_r3": 0.05556506870968139
+  },
+  "k4_null_witness": {
+    "min_atom_after_shift": 0.0525,
+    "max_margin_diff_1_to_3": 0.0,
+    "margins_unchanged": true,
+    "p_all_before": 0.0625,
+    "p_all_after": 0.0725,
+    "p_all_change": 0.009999999999999995,
+    "z_sum": 0.0
+  },
+  "note": "LP is exact for the population problem; no sampling error."
+}

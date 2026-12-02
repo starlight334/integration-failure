@@ -1,0 +1,31 @@
+{
+  "note": "Corollary 10.1 check: closed form vs discretized LP on [0,u]",
+  "benchmark": {
+    "q": 0.2,
+    "s": 0.08,
+    "u": 0.5,
+    "K": 10,
+    "closed_form": {
+      "a": 0.06666666666666668,
+      "m": 0.30769230769230765,
+      "lower": 5.242879999999999e-05,
+      "upper": 0.00030048077043133667
+    },
+    "lp": {
+      "lower": 5.2428822111950876e-05,
+      "upper": 0.0003004807699312875,
+      "lower_ok": true,
+      "upper_ok": true
+    },
+    "gap_lower": -2.2111950887925697e-11,
+    "gap_upper": 5.000491665706208e-13
+  },
+  "stress": {
+    "n_cases": 120,
+    "max_abs_lower_gap": 3.7966197963257287e-08,
+    "max_abs_upper_gap": 1.8020665709661543e-08,
+    "n_lower_violations": 0,
+    "n_upper_violations": 0
+  },
+  "script": "04_theory_advance/paperD_support_bound_check.py"
+}

@@ -1,0 +1,83 @@
+{
+  "script": "v62_paperD",
+  "n_checks": 12,
+  "n_failed": 0,
+  "checks": [
+    {
+      "label": "A_lower_matches",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_matches",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_witness_is_distribution_3",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_witness_marginals_3",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_is_attained_3",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_witness_is_distribution_4",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_witness_marginals_4",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "A_upper_is_attained_4",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_marginals_equal_3",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_allfail_differs_3",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_marginals_equal_4",
+      "pass_": true,
+      "detail": ""
+    },
+    {
+      "label": "B_allfail_differs_4",
+      "pass_": true,
+      "detail": ""
+    }
+  ],
+  "claims": {
+    "A_cases": "120.000000",
+    "A_worst_lower_gap": "0.000000000000",
+    "A_worst_upper_gap": "0.000000000000",
+    "A_upper_witness_mass_3": "1.000000000000",
+    "A_upper_witness_allfail_3": "0.700000",
+    "A_upper_witness_mass_4": "1.000000000000",
+    "A_upper_witness_allfail_4": "0.700000",
+    "B_marginal_gap_3": "0.000000000000",
+    "B_allfail_even_3": "0.000000",
+    "B_allfail_odd_3": "0.125000",
+    "B_marginal_gap_4": "0.000000000000",
+    "B_allfail_even_4": "0.062500",
+    "B_allfail_odd_4": "0.000000"
+  },
+  "extra": {}
+}

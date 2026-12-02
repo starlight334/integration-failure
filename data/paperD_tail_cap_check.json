@@ -1,0 +1,43 @@
+{
+  "description": "Tail-cap check: full-cap three-point law vs mass scan vs LP",
+  "spec": "C:\\Users\\16948\\Documents\\医学教育\\04_theory_advance\\PAPER_D_BUNDLE\\paperD_tail_cap_spec.json",
+  "q": 0.2,
+  "s": 0.08,
+  "t": 0.3,
+  "beta": 0.05,
+  "K": 10,
+  "full_cap_law": {
+    "a": 0.19999999999999996,
+    "mass_at_1": 0.05,
+    "mass_at_a": 0.7500000000000003,
+    "mass_at_0": 0.19999999999999962,
+    "value": 0.0500000768
+  },
+  "scan_over_mass_at_1": {
+    "mass_at_1": 0.05,
+    "a": 0.19999999999999996,
+    "mass_at_a": 0.7500000000000003,
+    "mass_at_0": 0.19999999999999962,
+    "value": 0.0500000768
+  },
+  "lp": {
+    "success": true,
+    "value": 0.050001388013525674,
+    "tail_mass": 0.05,
+    "support": [
+      0.11105000000000001,
+      0.1111,
+      0.29995,
+      1.0
+    ],
+    "weights": [
+      0.07652196929388208,
+      0.6380593063297966,
+      0.23541872437630512,
+      0.05
+    ]
+  },
+  "naive_minus_lp": -1.311213525673205e-06,
+  "scan_minus_lp": -1.311213525673205e-06,
+  "caveat": "LP is a numerical check on a grid; the scan is a three-point family, not a proof."
+}
