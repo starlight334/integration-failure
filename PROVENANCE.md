@@ -52,3 +52,12 @@ wants to rely on a number inside them should recompute it.
 
 Both were caught by the checks themselves, which is the reason they are kept rather than
 quietly fixed.
+
+## One difference between the sealed script and this copy
+
+The sealed script imported `common.py` and `simplex.py` from a sibling working directory.
+The copy in this repository adds that directory as a local path entry instead, so the
+script runs from a clean clone. That is a change of two characters and it changes no
+arithmetic: re-running the repository copy reproduces `verify/out/v62.json` byte for byte
+(sha256 `9935b317…2afb00a6`), which is the same file the sealed run produced.
+

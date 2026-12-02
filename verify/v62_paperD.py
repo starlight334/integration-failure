@@ -21,7 +21,7 @@ import sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "verify_20261128"))
+sys.path.insert(0, HERE)
 
 from common import Report                      # noqa: E402
 from simplex import linprog_min, linprog_max   # noqa: E402
